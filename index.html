@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Games Club</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f7f7f7;
+      text-align: center;
+      position: relative;
+    }
+
+    /* Logo */
+    .top-logo {
+      background: white;
+      padding: 5px 0;
+      z-index: 2;
+      position: relative;
+    }
+
+    .top-logo img {
+      max-width: 220px;
+    }
+
+    /* Header */
+    header {
+      background-color: #111;
+      color: white;
+      padding: 10px 20px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 35px;
+      z-index: 2;
+    }
+
+    .menu-toggle {
+      background: #444;
+      border: none;
+      color: white;
+      padding: 8px 15px;
+      cursor: pointer;
+      border-radius: 5px;
+      font-size: 16px;
+      position: absolute;
+      top: 50%;
+      right: 20px;
+      transform: translateY(-50%);
+      z-index: 3;
+    }
+
+    .scroll-text-wrapper {
+      overflow: hidden;
+      width: 100%;
+      max-width: 90%;
+      position: relative;
+      height: 19px;
+    }
+
+    .scroll-text {
+      position: absolute;
+      white-space: nowrap;
+      animation: scrollLeft 10s linear infinite;
+      font-size: 14px;
+      color: #fff;
+    }
+
+    @keyframes scrollLeft {
+      0% {
+        right: -100%;
+      }
+      100% {
+        right: 100%;
+      }
+    }
+
+    /* Transparent overlay menu */
+    .menu {
+      display: none;
+      position: absolute;
+      top: calc(100px + 60px); /* logo + header height */
+      left: 0;
+      width: 100%;
+      background: rgba(34, 34, 34, 0.85);
+      z-index: 5;
+      backdrop-filter: blur(4px);
+    }
+
+    .menu a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .menu a:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Inserted Image Section */
+    .feature-image {
+      margin: 15px auto;
+      max-width: 355px;
+    }
+
+    .feature-image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    /* App Name & Download Button */
+    .app-name {
+      font-size: 1.5em;
+      margin: 15px 0 5px; /* Reduced top margin */
+      color: #222;
+      font-weight: bold;
+      position: relative;
+      z-index: 1;
+    }
+
+    .download-button {
+      display: inline-block;
+      padding: 8px 30px;
+      background: linear-gradient(135deg, #ff0066, #ff6600);
+      color: white;
+      font-size: 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: transform 0.2s;
+      margin-bottom: 10px; /* Reduced bottom margin */
+      position: relative;
+      z-index: 1;
+    }
+
+    .download-button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo -->
+  <div class="top-logo">
+    <img src="https://i.postimg.cc/3wvRcrjj/196-GC-Logo.png" alt="Logo" />
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="scroll-text-wrapper">
+      <div class="scroll-text">Welcome to Games Club! Download High Winning Games !</div>
+    </div>
+    <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+  </header>
+
+  <!-- Transparent Menu -->
+  <div class="menu" id="menu">
+    <a href="https://t.me/gamesclubkk" target="_blank">Join Telegram</a>
+    <a href="https://whatsapp.com/channel/0029VbBBMtq6GcGEbkV61p2g" target="_blank">Join WhatsApp</a>
+    
+  </div>
+
+  <!-- Inserted Image -->
+  <div class="feature-image">
+    <img src="https://i.postimg.cc/T2qH1ccz/notice-764337.jpg" alt="Featured Image">
+  </div>
+
+
+<span style="color: red; font-size: 30px; font-weight: bold;">Top Wining Games</span>
+
+<hr style="border: none; height: 3px; background-color: orange; width: 70%;">
+
+  <!-- App Name & Download Block 1 -->
+  <div class="app-name">3Card Fly</div>
+  <a href="https://3cardfly.com/?from_gameid=4218188&channelCode=100000" class="download-button">Download Now</a>
+
+  <!-- App Name & Download Block 2 -->
+  <div class="app-name">3Patti Union</div>
+  <a href="https://3pattiunion.com/?from_gameid=4217823&channelCode=4214897" class="download-button">Download Now</a>
+
+  <!-- App Name & Download Block 2 -->
+  <div class="app-name">Ludo Good</div>
+  <a href="https://megaludogood.com/?from_gameid=4428802&channelCode=100000" class="download-button">Download Now</a>
+
+  <!-- App Name & Download Block 2 -->
+  <div class="app-name">3Patti Pak</div>
+  <a href="https://3pattipak.com?from_gameid=5107097&channelCode=5106780" class="download-button">Download Now</a>
+
+  <!-- App Name & Download Block 2 -->
+  <div class="app-name">3Patti Wingo</div>
+  <a href="https://3pattiwingo.com?from_gameid=2949605&channelCode=100000" class="download-button">Download Now</a>
+
+<!-- App Name & Download Block 2 -->
+  <div class="app-name">3Patti Pearl</div>
+  <a href="https://3pattipearl.com/?from_gameid=4214205&channelCode=100000" class="download-button">Download Now</a>
+
+<!-- App Name & Download Block 2 -->
+  <div class="app-name">3Patti Crown</div>
+  <a href="https://3patticrown.net/?from_gameid=3079047&channelCode=100000" class="download-button">Download Now</a>
+
+<!-- App Name & Download Block 2 -->
+  <div class="app-name">3Patti Gold
+  <span style="color: red; font-size: 16px;">(New)</div>
+  <a href="https://rummybd.com/?code=5759701" class="download-button">Download Now</a>
+
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.style.display = menu.style.display === "block" ? "none" : "block";
+    }
+  </script>
+
+<br>
+<br>
+<br>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<footer style="background: #1e1e1e; color: #ccc; padding: 20px; text-align: center;">
+  <div style="margin-bottom: 20px;">
+    <span style="font-size: 18px;">Join us on:</span><br><br>
+
+    <!-- Telegram -->
+    <a href="https://t.me/gamesclubkk" target="_blank" style="margin: 0 20px; text-decoration: none; color: #0088cc;">
+      <i class="fab fa-telegram" style="font-size: 18px;"></i> Telegram
+    </a>
+
+    <!-- WhatsApp -->
+    <a href="https://whatsapp.com/channel/0029VbBBMtq6GcGEbkV61p2g" target="_blank" style="margin: 0 20px; text-decoration: none; color: green;">
+      <i class="fab fa-whatsapp" style="font-size: 18px;"></i> WhatsApp
+    </a>
+  </div>
+
+<!-- Footer --> 
+  <!-- Copyright -->
+  <p style="margin: 0; font-size: 14px;">
+    © 2025 Games Club All rights reserved.
+  </p>
+</footer>
+    
+
+
+</body>
+</html>
